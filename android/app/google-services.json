@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "301346212645",
+    "project_id": "saikodex-8df30",
+    "storage_bucket": "saikodex-8df30.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:301346212645:android:1d7a7861222f4f1a9268cc",
+        "android_client_info": {
+          "package_name": "com.example.saikodex"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaKxdeih5wXZTQz0bW91uFhKIVAms93LI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:301346212645:android:bd2ce2acc1f2656f9268cc",
+        "android_client_info": {
+          "package_name": "com.saikodex.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaKxdeih5wXZTQz0bW91uFhKIVAms93LI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
